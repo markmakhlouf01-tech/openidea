@@ -19,7 +19,8 @@
     "plugins",
     "test-results",
     "playwright-report",
-    ".claude"
+    ".claude",
+    ".agents/skills/unslop"
   ],
   "rules": {
     "constructor-super": "error",

@@ -21,7 +21,8 @@
     "fixtures",
     "plugins/*/web",
     "plugins/official/*/web",
-    "crates/**/tests/fixtures"
+    "crates/**/tests/fixtures",
+    ".agents/skills/unslop"
   ],
   "overrides": [
     {

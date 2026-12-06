@@ -69,7 +69,11 @@ Do not use Impeccable or its related skills in this repository, including global
 Shared agent skills live in `.agents/skills/` (`.claude/skills/` links to them):
 `verify` drives the running app through Tauri MCP and captures screenshot evidence;
 `issue-fix` takes an issue from reproduction to one PR;
-`eval` takes a failing code-intelligence eval to a fix with before / after numbers.
+`eval` takes a failing code-intelligence eval to a fix with before / after numbers;
+`unslop` audits and redesigns a screen that looks AI-generated. It is vendored from
+[heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0, keep the credit): update it by copying upstream,
+not by editing it here; formatter and linter skip it. Here the Styling rules above win over its own
+choices: colours and metrics from `tokens.css`, icons from `src/ui/icons.tsx`, strings through the text catalog.
 
 ## Commands
 
